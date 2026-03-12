@@ -6,12 +6,13 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.klef.fsad</groupId>
-    <artifactId>supplier-order-service</artifactId>
+    <artifactId>hotel-service</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
-    <name>SupplierOrder Service</name>
-    <description>Spring Boot REST API for SupplierOrder Management</description>
+    <name>Hotel Service</name>
+    <description>Spring Boot REST API for Hotel Management</description>
+
 
     <parent>
         <groupId>org.springframework.boot</groupId>
