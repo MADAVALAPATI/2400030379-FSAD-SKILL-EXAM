@@ -1,0 +1,7 @@
+com\klef\fsad\exam\controller\SupplierOrderController.class
+com\klef\fsad\exam\repository\SupplierOrderRepository.class
+com\klef\fsad\exam\service\SupplierOrderService.class
+com\klef\fsad\exam\entity\SupplierOrder.class
+com\klef\fsad\exam\SupplierOrderApplication.class
+com\klef\fsad\exam\controller\SupplierOrderController$SuccessResponse.class
+com\klef\fsad\exam\controller\SupplierOrderController$ErrorResponse.class
